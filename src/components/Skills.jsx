@@ -15,7 +15,7 @@ function Skills() {
   "Attention to Detail",
   "Payroll Administration",
   "HR Administration",
-  "Cepat Belajar",
+  "Quick Adaptability",
   "Fast Learner",
 ];
 
